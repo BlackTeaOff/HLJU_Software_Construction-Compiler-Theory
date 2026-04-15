@@ -1,0 +1,6 @@
+int a = 1;
+int b = 2;
+double c = 3.14;
+float d = 5.16;
+double f = 3.14.15;
+2a inta 3.a.s
